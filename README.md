@@ -1,81 +1,47 @@
-[OS Name]
-
-[A punchy one-line tagline, e.g., A lightweight, POSIX-inspired x86_64 microkernel written from scratch in Rust.]
-
-
-
-
-✨ Overview
-
-[OS Name] is a custom operating system built from the ground up for learning, experimentation, and low-level system exploration. Designed with simplicity and modularity in mind, it boots natively on modern hardware and virtual machines without relying on existing OS kernels.
-
-📸 Screenshots
-
-(Drop a screenshot or GIF of your OS booting in QEMU or running a terminal shell here!)
-text
-  [ OS Name v0.1.0 ]
-  Kernel: 64-bit Higher-Half | Memory: 128 MB | Uptime: 00:00:04
-  root@os-name:/# uname -a
-  [OS Name] 0.1.0 x86_64 Custom Kernel
-Use code with caution.
-
-🚀 Features
-
-• Bootloader: UEFI / Multiboot2 compliant boot sequence (via Limine / GRUB).
-• Memory Management: Physical frame allocator, 4-level paging, and a custom kernel heap allocator.
-• Interrupts & Syscalls: Full IDT setup, PIC/APIC support, and basic syscall interface.
-• Multitasking: Preemptive round-robin scheduler with kernel and user-space thread support.
-• File System: Virtual File System (VFS) layer with initial RAM disk (initrd) and FAT32 support.
-• Drivers: PS/2 keyboard, serial UART output, PCI enumeration, and VGA/framebuffer graphics.
-• User Space: Interactive CLI shell with basic built-in commands.
-
-🛠️ Building & Running
-
-
-Prerequisites
-
-Make sure you have the following tools installed on your host machine:
-• gcc / clang (Cross-compiler targeting x86_64-elf)
-• nasm (For assembly routines)
-• make / cmake
-• xorriso (For generating bootable ISO images)
-• qemu-system-x86_64 (For emulation and testing)
-
-Build Instructions
-
-1. Clone the repository:bash
-git clone https://github.com/[your-username]/[os-name].git
-cd [os-name]
-Use code with caution.
-2. Compile the kernel and create the ISO:bash
-make all
-Use code with caution.
-3. Run in QEMU:bash
-make run
-Use code with caution.
-
-🗂️ Project Structure
-
-Show Code
-Download diagram SVG
-
-🗺️ Roadmap
-
-• [x] Boot to 64-bit Long Mode
-• [x] Framebuffer text rendering & serial logging
-• [x] GDT, IDT, and basic interrupt handling
-• [x] Physical and virtual memory management
-• [ ] Preemptive multitasking & Ring 3 user mode
-• [ ] Basic GUI / Window compositor
-• [ ] Networking stack (E1000 driver + TCP/IP)
-• [ ] Self-hosting toolchain
-
-📚 Acknowledgements & Resources
-
-Building an OS is no small feat. Special thanks to the communities and documentation that made this possible:
-• OSDev Wiki for comprehensive hardware and architecture specs.
-• [Bootloader Name, e.g., Limine] for clean, modern boot protocol support.
-
-📄 License
-
-Distributed under the [MIT / GPLv3] License. See LICENSE for more information.
+<div align="center">
+J A K E O S
+Built from scratch. Engineered with curiosity. Powered by ambition.
+![Project](https://img.shields.io/badge/PROJECT-JakeOS-171717?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-eac54f?style=for-the-badge)
+![Architecture](https://img.shields.io/badge/FOUNDATION-FROM%20SCRATCH-171717?style=for-the-badge)
+![AI](https://img.shields.io/badge/DEVELOPMENT-AI%20ASSISTED-171717?style=for-the-badge)
+An independent operating system. An experiment in building computing from the ground up.
+Overview · Philosophy · Roadmap · Development
+</div>
+---
+Overview
+JakeOS is an independent operating system built from scratch with the assistance of artificial intelligence.
+The project explores what it takes to create an operating system from its foundations rather than simply customizing an existing Linux distribution.
+JakeOS is a personal experiment in low-level programming, operating system architecture, hardware interaction, and human–AI collaboration.
+> Why customize an operating system when you can build your own?
+Philosophy
+Independence — build from the ground up.
+Simplicity — keep the system understandable and intentional.
+Performance — minimize unnecessary overhead.
+Control — understand what happens beneath the interface.
+Experimentation — break things, learn from them, and build something better.
+Roadmap
+The following are development goals, not claims of currently supported features.
+Component	Goal
+Boot process	Reliable system initialization
+Kernel	Core operating system functionality
+Memory	Memory management and allocation
+Graphics	Native graphical interface
+Input	Keyboard and mouse support
+Storage	File system and persistent storage
+Networking	Network connectivity and Wi-Fi support
+Applications	Native application environment
+Stability	Debugging, optimization and hardware compatibility
+Development
+JakeOS is developed by Jake with the assistance of AI tools throughout the engineering process.
+AI is used as a development partner to assist with architecture, implementation, debugging, technical research, and documentation. The project is an exploration of how artificial intelligence can help an independent developer undertake complex systems engineering.
+The objective is not simply to generate code, but to build, test, understand, and continuously improve a functioning operating system.
+Project Status
+JakeOS is experimental software under active development. Features, architecture, and compatibility may change as development progresses.
+It is not intended to replace a production operating system at this stage. Test experimental builds in a virtual machine or on dedicated test hardware.
+---
+<div align="center">
+JAKEOS
+From the first instruction to the final interface.
+Developed by Jake · Built with the assistance of AI
+</div>
